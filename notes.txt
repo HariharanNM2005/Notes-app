@@ -1,0 +1,28 @@
+CREATE DATABASE note_app;
+USE note_app;
+
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(255) UNIQUE NOT NULL,
+    email VARCHAR(255) UNIQUE NOT NULL,
+    contact VARCHAR(20),
+    password VARCHAR(255) NOT NULL,
+    profile_image VARCHAR(255)
+);
+
+CREATE TABLE notes (
+    note_id INT AUTO_INCREMENT PRIMARY KEY,
+    user_id INT,
+    note TEXT NOT NULL,
+    date DATE,
+    FOREIGN KEY (user_id) REFERENCES users(id)
+);
+node  
+npm init -y
+npm install express mysql2 bycryptjs jsonwebtoken cookie-parser dotenv multer cors
+node index
+frontend
+npm create vite@latest .
+npm i react-router-dom axios
+npm install 
+npm run dev
